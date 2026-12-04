@@ -81,8 +81,3 @@ I'm looking for roles where **biomedical data, machine learning, and careful eng
 
 <p align="center"><sub>Built with coffee and a suspicious number of overnight jobs.</sub></p>
 
-## Let's work together
-
-I'm interested in research analyst, data analyst, and data scientist roles where careful statistics, biomedical data, or machine learning matter. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/juan-pablo-arango-0380b0191/).
-
-<p align="center"><sub>Way too much insomnia, so there's usually something running overnight.</sub></p>
