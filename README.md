@@ -19,13 +19,44 @@
 
 ## 🧭 My path (the short version)
 
-I started in **Applied Mathematics at Waterloo**, where I fell for numerical methods, stochastic modelling, and the idea that a good model can say something true about a messy world. I then moved into **Communication Engineering at Carleton** (co-op), which took me into industry:
+I started in **Applied Mathematics at Waterloo**, where I fell for numerical methods, stochastic modelling, and the idea that a good model can say something true about a messy world. I then moved into **Communication Engineering at Carleton** (co-op), which took me into industry and taught me to build software that other people depend on every day.
 
-- **Ericsson**: designed 5G Cloud RAN systems (RF link budgets, Docker, Kubernetes, Jenkins CI/CD)
-- **Nokia**: optimized real-time C/C++ communication protocols and cut latency by 25%
-- **Neurobotx**: built real-time communication and REST interfaces for a biomedical device
+### 📡 Ericsson: Cloud RAN Systems Designer (intern)
+
+I worked on 5G radio systems, from RF link budgets and TRX architecture to the infrastructure that keeps the software honest.
+
+- **Real-time test dashboard.** I built a live dashboard that pulled git data from the team's current projects and turned it into statistics on test failures. It tied together Jenkins and OpenSearch Dashboards, so engineers could see at a glance what was breaking and where. I took it to a near-finished state during my internship.
+- **Infrastructure upkeep.** I maintained Kubernetes and Docker code, plus the CI/CD pipelines the team relied on.
+
+### 🔧 Nokia: Embedded Software Engineer (intern)
+
+- **Embedded C maintenance.** I maintained and optimized embedded C/C++ communication code, cutting latency by 25%.
+- **A helper for C programmers.** I built a code-helper tool to make everyday C work easier for the other developers on the team.
+- **Testing tools.** I wrote network performance testing tools in Unix environments.
+
+### 🩺 Neurobotx: Full Stack Developer (contract)
+
+I built real-time communication and REST interfaces for a biomedical device.
 
 That last one planted a seed. Signals, graphs, and statistics are the same tools whether you point them at a wireless network or a human brain, so I pointed them at the brain.
+
+## 🛰️ Featured project: LEO satellite network simulator
+
+My Carleton engineering capstone. Instead of simulating one piece of a satellite network, I built the **whole stack from the sky down to the packets**:
+
+```mermaid
+flowchart TB
+    A["🌍 Orbit simulation<br/>LEO satellites moving over time"] --> B["📶 Layer 1: Physical<br/>RF link budgets"]
+    B --> C["🔗 Layer 2: Data link"]
+    C --> D["🧭 Layer 3: Network<br/>OSPF routing"]
+    D --> E["🤖 ML performance prediction"]
+```
+
+- **Orbits.** I simulated satellite orbits so the network's shape changes realistically over time, because in a low-earth-orbit system the links are always moving.
+- **OSI layers 1 to 3.** Every layer is modelled in one connected simulation: the physical layer (RF link budget modelling), the data link layer, and the network layer (OSPF routing across the changing topology).
+- **Machine learning.** On top of the simulation, I trained models to predict network performance, turning simulated results into something you can forecast.
+
+It's where my math background, my communications training, and my ML interests met.
 
 ## 🧠 What I'm doing now
 
@@ -60,13 +91,14 @@ On the side, at Carleton I work on **graph neural networks + reinforcement learn
 | **Neuroimaging** | MRtrix3 · FSL · FreeSurfer · MNE-Python · 3D Slicer · PyRadiomics · SimpleITK |
 | **Signals & ML** | Spectral analysis · digital filter design · feature engineering · GNNs · explainable AI |
 | **Statistics** | Bayesian hierarchical models · GLMs · permutation tests · nonparametric methods · FDR |
+| **Engineering** | C/C++ · embedded systems · CI/CD · Kubernetes · REST APIs · network simulation |
 | **Also** | MATLAB · SQL · AWS · Prometheus · Grafana · OpenSearch · DataLad · TrueNAS |
 
 ## 📂 Projects worth a look
 
 | Project | What it is |
 |---|---|
-| [CapstoneProjectSatHalim](https://github.com/JPArangoRenteria/CapstoneProjectSatHalim) | LEO satellite network simulator: RF link budgets, OSPF routing, ML-based performance prediction |
+| [CapstoneProjectSatHalim](https://github.com/JPArangoRenteria/CapstoneProjectSatHalim) | LEO satellite network simulator: orbits, OSI layers 1 to 3, OSPF routing, ML performance prediction |
 | [MilitaryBattleVisualization](https://github.com/JPArangoRenteria/MilitaryBattleVisualization) | Data visualization in Python |
 | [VotingSystem](https://github.com/JPArangoRenteria/VotingSystem) | Exploring how different voting systems behave, simulator planned |
 | [jparangorenteria.github.io](https://jparangorenteria.github.io) | My personal site |
@@ -77,7 +109,6 @@ On the side, at Carleton I work on **graph neural networks + reinforcement learn
 
 I'm looking for roles where **biomedical data, machine learning, and careful engineering** meet: research analyst, data scientist, ML engineer, or computational neuroscience positions. If you have a messy dataset and a question worth asking, I'd love to hear about it.
 
-👉 The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/juan-pablo-arango-0380b0191/).
+👉 The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/juan-pablo-arango-0380b0191/) or by [email](mailto:juan.pablo.arango.renteria@gmail.com).
 
 <p align="center"><sub>Built with coffee and a suspicious number of overnight jobs.</sub></p>
-
