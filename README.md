@@ -6,8 +6,28 @@ I'm an engineer with an interdisciplinary background in **applied mathematics, c
 
 My work and projects span telecommunications, network engineering, computational neuroscience, signal processing, graph-based learning, and data analysis. I'm particularly interested in the intersection of mathematical modelling, software engineering, and applied research.
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Applied_Mathematics-355C7D?style=for-the-badge" alt="Applied Mathematics" />
+  <img src="https://img.shields.io/badge/Communications_Engineering-6C5B7B?style=for-the-badge" alt="Communications Engineering" />
+  <img src="https://img.shields.io/badge/Scientific_Computing-2A9D8F?style=for-the-badge" alt="Scientific Computing" />
+  <img src="https://img.shields.io/badge/Applied_AI%2FML-E76F51?style=for-the-badge" alt="Applied AI and machine learning" />
+  <img src="https://img.shields.io/badge/Signal_Processing-457B9D?style=for-the-badge" alt="Signal Processing" />
+</p>
+
+<p align="center">
+  <a href="#experience">Experience</a> ·
+  <a href="#featured-projects">Featured Projects</a> ·
+  <a href="#additional-projects">Additional Projects</a> ·
+  <a href="#technical-skills">Technical Skills</a> ·
+  <a href="#education">Education</a> ·
+  <a href="#languages">Languages</a> ·
+  <a href="#areas-of-interest">Areas of Interest</a> ·
+  <a href="#lets-connect">Let's Connect</a>
+</p>
+
 ---
 
+<a id="experience"></a>
 ## 🧑‍💻 Professional Experience
 
 ### Research Analyst — University Health Network (UHN)
@@ -43,6 +63,7 @@ My work and projects span telecommunications, network engineering, computational
 
 ---
 
+<a id="featured-projects"></a>
 ## 🚀 Featured Projects
 
 These projects represent the main areas of engineering, research, and software development that I explore.
@@ -160,6 +181,7 @@ The project explores how linguistic structures can be represented and investigat
 
 ---
 
+<a id="additional-projects"></a>
 ## 🔬 Additional Projects
 
 Smaller projects and experiments covering mathematical modelling, software development, network analysis, and computational methods.
@@ -172,6 +194,7 @@ Smaller projects and experiments covering mathematical modelling, software devel
 
 ---
 
+<a id="technical-skills"></a>
 ## 🛠️ Technical Skills
 
 ### Programming Languages
@@ -227,6 +250,7 @@ Smaller projects and experiments covering mathematical modelling, software devel
 
 ---
 
+<a id="education"></a>
 ## 🎓 Education
 
 **Carleton University**  
@@ -239,6 +263,7 @@ Bachelor of Mathematics — Applied Mathematics
 
 ---
 
+<a id="languages"></a>
 ## 🌎 Languages
 
 - Spanish — Native
@@ -247,6 +272,7 @@ Bachelor of Mathematics — Applied Mathematics
 
 ---
 
+<a id="areas-of-interest"></a>
 ## 🔍 Areas of Interest
 
 - Telecommunications and wireless communications
@@ -262,6 +288,7 @@ Bachelor of Mathematics — Applied Mathematics
 
 ---
 
+<a id="lets-connect"></a>
 ## 🤝 Let's Connect
 
 I'm interested in opportunities and collaborations involving telecommunications engineering, scientific computing, applied AI/ML, research software, and computational engineering.
