@@ -1,6 +1,10 @@
+<div align="center">
+
 # Hi, I'm Juan Pablo 👋
 
 ### Applied Mathematics & Communications Engineer | Scientific Computing | Applied AI/ML | Signal Processing
+
+</div>
 
 I'm an engineer with an interdisciplinary background in **applied mathematics, communications engineering, scientific computing, and machine learning**. I enjoy building computational tools, investigating complex systems, and applying mathematical and engineering methods to practical problems.
 
@@ -11,7 +15,8 @@ My work and projects span telecommunications, network engineering, computational
 ## 🧑‍💻 Professional Experience
 
 ### Research Analyst — University Health Network (UHN)
-* Krembil Brain Institute | 2025–2026
+
+**Krembil Brain Institute | 2025–2026**
 
 - Developed computational workflows for neuroimaging and diffusion MRI analysis.
 - Worked with tractography, tractometry, signal processing, and quantitative imaging.
@@ -20,7 +25,8 @@ My work and projects span telecommunications, network engineering, computational
 - Worked with tools including MRtrix3, FSL, FreeSurfer, DIPY, Python, and DataLad.
 
 ### Cloud RAN Systems Designer — Ericsson
-* 2023–2024
+
+**2023–2024**
 
 - Worked on Cloud Radio Access Network (Cloud RAN) systems and telecommunications engineering.
 - Contributed to system design, RF link-budget analysis, and testing workflows.
@@ -28,14 +34,16 @@ My work and projects span telecommunications, network engineering, computational
 - Developed and improved tools for system testing and performance analysis.
 
 ### Embedded Software Developer — Nokia
-* 2022
+
+**2022**
 
 - Worked with embedded C/C++ development and Linux-based systems.
 - Contributed to network performance testing and optimization.
 - Worked on performance analysis and testing workflows, including improvements that reduced latency.
 
 ### Software Developer — Neurobotx
-* 2021
+
+**2021**
 
 - Contributed to software development for biomedical technology.
 - Worked with real-time communication and REST interfaces.
