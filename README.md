@@ -6,7 +6,7 @@
 
 **Toronto, Canada** · **English, French, Spanish**
 
-[LinkedIn](https://www.linkedin.com/in/juan-pablo-arango-0380b0191) · [Personal Website](https://jparangorenteria.github.io) · [Email](mailto:juanpablo.arangorenteria@mail.utoronto.ca)
+[LinkedIn](https://www.linkedin.com/in/juan-pablo-arango-0380b0191) · [Personal Website](https://jparangorenteria.github.io)
 
 </div>
 
@@ -123,7 +123,7 @@ A research-tooling project for analyzing publication trends and relationships in
 
 **Research and Imaging:** MRtrix3, FSL, FreeSurfer, DIPY, MNE, SimpleITK, PyRadiomics, DataLad
 
-**Engineering Tools:** Git, GitHub, CI/CD, REST APIs, Gradio, Grafola, Open vSwitch, TrueNAS
+**Engineering Tools:** Git, GitHub, CI/CD, REST APIs, Gradio, Open vSwitch, TrueNAS
 
 ---
 
