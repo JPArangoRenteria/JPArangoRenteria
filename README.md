@@ -1,114 +1,273 @@
-<h1 align="center">Hola, I'm Juan Pablo 👋</h1>
+# Hi, I'm Juan Pablo 👋
 
-<p align="center">
-  <i>A mathematician turned engineer turned neuroscience data person.</i><br>
-  I build the pipelines that help researchers see what's hiding in brain scans and biological signals.
-</p>
+### Applied Mathematics & Communications Engineer | Scientific Computing | Applied AI/ML | Signal Processing
 
-<p align="center">
-  📍 Toronto, Canada &nbsp;·&nbsp; 🇨🇴 Colombian-born &nbsp;·&nbsp; 🗣️ Spanish · English · Français &nbsp;·&nbsp; 🌙 Way too much insomnia
-</p>
+I'm an engineer with an interdisciplinary background in **applied mathematics, communications engineering, scientific computing, and machine learning**. I enjoy building computational tools, investigating complex systems, and applying mathematical and engineering methods to practical problems.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/juan-pablo-arango-0380b0191/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20talk-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://jparangorenteria.github.io"><img src="https://img.shields.io/badge/Website-jparangorenteria.github.io-1e2327?logo=githubpages&logoColor=white" alt="Website"></a>
-  <img src="https://img.shields.io/badge/Open%20to-opportunities-2ea44f" alt="Open to opportunities">
-</p>
+My work and projects span telecommunications, network engineering, computational neuroscience, signal processing, graph-based learning, and data analysis. I'm particularly interested in the intersection of mathematical modelling, software engineering, and applied research.
 
 ---
 
-## 🧭 My path (the short version)
+## 🧑‍💻 Professional Experience
 
-I started in **Applied Mathematics at Waterloo**, where I fell for numerical methods, stochastic modelling, and the idea that a good model can say something true about a messy world. I then moved into **Communication Engineering at Carleton** (co-op), which took me into industry and taught me to build software that other people depend on every day.
+### Research Analyst — University Health Network (UHN)
+* Krembil Brain Institute | 2025–2026
 
-### 📡 Ericsson: Cloud RAN Systems Designer (intern)
+- Developed computational workflows for neuroimaging and diffusion MRI analysis.
+- Worked with tractography, tractometry, signal processing, and quantitative imaging.
+- Explored graph-based methods and machine learning for neuroscience research.
+- Contributed to research computing infrastructure, data management, and reproducible workflows.
+- Worked with tools including MRtrix3, FSL, FreeSurfer, DIPY, Python, and DataLad.
 
-I worked on 5G radio systems, from RF link budgets and TRX architecture to the infrastructure that keeps the software honest.
+### Cloud RAN Systems Designer — Ericsson
+* 2023–2024
 
-- **Real-time test dashboard.** I built a live dashboard that pulled git data from the team's current projects and turned it into statistics on test failures. It tied together Jenkins and OpenSearch Dashboards, so engineers could see at a glance what was breaking and where. I took it to a near-finished state during my internship.
-- **Infrastructure upkeep.** I maintained Kubernetes and Docker code, plus the CI/CD pipelines the team relied on.
+- Worked on Cloud Radio Access Network (Cloud RAN) systems and telecommunications engineering.
+- Contributed to system design, RF link-budget analysis, and testing workflows.
+- Worked with Linux, Kubernetes, Docker, CI/CD, and monitoring technologies.
+- Developed and improved tools for system testing and performance analysis.
 
-### 🔧 Nokia: Embedded Software Engineer (intern)
+### Embedded Software Developer — Nokia
+* 2022
 
-- **Embedded C maintenance.** I maintained and optimized embedded C/C++ communication code, cutting latency by 25%.
-- **A helper for C programmers.** I built a code-helper tool to make everyday C work easier for the other developers on the team.
-- **Testing tools.** I wrote network performance testing tools in Unix environments.
+- Worked with embedded C/C++ development and Linux-based systems.
+- Contributed to network performance testing and optimization.
+- Worked on performance analysis and testing workflows, including improvements that reduced latency.
 
-### 🩺 Neurobotx: Full Stack Developer (contract)
+### Software Developer — Neurobotx
+* 2021
 
-I built real-time communication and REST interfaces for a biomedical device.
+- Contributed to software development for biomedical technology.
+- Worked with real-time communication and REST interfaces.
+- Supported integration between software components and biomedical systems.
 
-That last one planted a seed. Signals, graphs, and statistics are the same tools whether you point them at a wireless network or a human brain, so I pointed them at the brain.
+---
 
-## 🛰️ Featured project: LEO satellite network simulator
+## 🚀 Featured Projects
 
-My Carleton engineering capstone. Instead of simulating one piece of a satellite network, I built the **whole stack from the sky down to the packets**:
+These projects represent the main areas of engineering, research, and software development that I explore.
 
-```mermaid
-flowchart TB
-    A["🌍 Orbit simulation<br/>LEO satellites moving over time"] --> B["📶 Layer 1: Physical<br/>RF link budgets"]
-    B --> C["🔗 Layer 2: Data link"]
-    C --> D["🧭 Layer 3: Network<br/>OSPF routing"]
-    D --> E["🤖 ML performance prediction"]
-```
+### 1. LEO Satellite Network Simulator
 
-- **Orbits.** I simulated satellite orbits so the network's shape changes realistically over time, because in a low-earth-orbit system the links are always moving.
-- **OSI layers 1 to 3.** Every layer is modelled in one connected simulation: the physical layer (RF link budget modelling), the data link layer, and the network layer (OSPF routing across the changing topology).
-- **Machine learning.** On top of the simulation, I trained models to predict network performance, turning simulated results into something you can forecast.
+**Telecommunications | Satellite Networks | RF Engineering | Network Simulation**
 
-It's where my math background, my communications training, and my ML interests met.
+[Repository](https://github.com/JPArangoRenteria/CapstoneProjectSatHalim)
 
-## 🧠 What I'm doing now
+A satellite network simulation project exploring low Earth orbit (LEO) communications, network architecture, and connectivity.
 
-I'm a **Research Analyst at the [Hodaie Lab](https://www.uhn.ca/KrembilResearch)** (Krembil Brain Institute, UHN / University of Toronto), where I build computational pipelines for chronic pain research.
+Areas explored include:
+- Satellite network and orbital simulation.
+- RF link-budget calculations.
+- Network architecture and OSI layers.
+- Routing and network connectivity, including OSPF.
+- Machine-learning approaches to network performance prediction.
 
-- 🔬 **Tractometry at scale**: automated along-tract analysis of the trigeminal nerve across a **120-patient cohort**, mapping where along a nerve microstructure changes instead of settling for one global average
-- 🧲 **7T imaging**: contributing to an ultra-high-field study of the trigeminal nuclei and their connections
-- 🧬 **Rare disease, small samples**: built the tractography workflow for a glossopharyngeal neuralgia case series, where the nerve is tiny and sits right next to its neighbours
-- 🗺️ **Heatmaps clinicians can read**: turning tract statistics into 3D visualizations for neurosurgical use
-- 🤖 **Models with a purpose**: linking imaging features to pain laterality and surgical outcomes, with explainability built in
-- 🗄️ **The unglamorous essentials**: helping move the lab's data from DataLad to TrueNAS, and keeping our GitHub repos documented so the next person can reproduce the work without needing me
+**Project demonstrations:**
 
-On the side, at Carleton I work on **graph neural networks + reinforcement learning** for wireless resource scheduling, and on **ML for sleep apnea and hypopnea detection** from physiological signals.
+[![LEO Satellite Simulator Demo](https://img.youtube.com/vi/mApiXjqlocE/0.jpg)](https://www.youtube.com/watch?v=mApiXjqlocE&t=2s)
 
-📄 **Output so far:** 2 manuscripts in review and 3 abstracts at the WSSFN 2026 World Congress in Marseille.
+[![LEO Satellite Simulator Demo 2](https://img.youtube.com/vi/2t-wY47m698/0.jpg)](https://www.youtube.com/watch?v=2t-wY47m698)
 
-## 🛠️ Toolbox
+### 2. Software-Defined Networking Simulation
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+**Computer Networks | SDN | Mininet | OpenFlow**
 
-| | |
-|---|---|
-| **Neuroimaging** | MRtrix3 · FSL · FreeSurfer · MNE-Python · 3D Slicer · PyRadiomics · SimpleITK |
-| **Signals & ML** | Spectral analysis · digital filter design · feature engineering · GNNs · explainable AI |
-| **Statistics** | Bayesian hierarchical models · GLMs · permutation tests · nonparametric methods · FDR |
-| **Engineering** | C/C++ · embedded systems · CI/CD · Kubernetes · REST APIs · network simulation |
-| **Also** | MATLAB · SQL · AWS · Prometheus · Grafana · OpenSearch · DataLad · TrueNAS |
+[Repository](https://github.com/JPArangoRenteria/SYSC4701Project)
 
-## 📂 Projects worth a look
+A network simulation environment built around Software-Defined Networking concepts.
 
-| Project | What it is |
-|---|---|
-| [CapstoneProjectSatHalim](https://github.com/JPArangoRenteria/CapstoneProjectSatHalim) | LEO satellite network simulator: orbits, OSI layers 1 to 3, OSPF routing, ML performance prediction |
-| [MilitaryBattleVisualization](https://github.com/JPArangoRenteria/MilitaryBattleVisualization) | Data visualization in Python |
-| [VotingSystem](https://github.com/JPArangoRenteria/VotingSystem) | Exploring how different voting systems behave, simulator planned |
-| [jparangorenteria.github.io](https://jparangorenteria.github.io) | My personal site |
+The project explores:
+- Mininet network emulation.
+- Open vSwitch and Ryu controller integration.
+- MAC-learning-based forwarding.
+- Network traffic generation and monitoring.
+- Packet flooding and source-IP spoofing scenarios.
+- Network metrics collection and analysis.
 
-> Most of my current research code touches clinical data, so it lives in private lab repositories. I'm always happy to talk through the methods and design decisions.
+The project provides an environment for experimenting with network behaviour, traffic flows, and SDN control.
 
-## 🤝 Let's work together
+### 3. k-space Playground
 
-I'm looking for roles where **biomedical data, machine learning, and careful engineering** meet: research analyst, data scientist, ML engineer, or computational neuroscience positions. If you have a messy dataset and a question worth asking, I'd love to hear about it.
+**Signal Processing | MRI | Fourier Analysis | Scientific Computing**
 
-👉 The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/juan-pablo-arango-0380b0191/) or by [email](mailto:juan.pablo.arango.renteria@gmail.com).
+[Repository](https://github.com/JPArangoRenteria/Fourier-Project)
 
-<p align="center"><sub>Built with coffee and a suspicious number of overnight jobs.</sub></p>
+An interactive application for exploring the relationship between MRI k-space and image reconstruction through Fourier transforms.
+
+Features include:
+- Interactive k-space visualization.
+- Fourier-domain image transformations.
+- Low-pass and high-pass filtering.
+- Gaussian filtering.
+- Undersampling and aliasing demonstrations.
+- Noise and spike-artifact simulations.
+- Automated tests and figure generation.
+
+Built using Python, NumPy, scikit-image, and Gradio.
+
+### 4. Graph Neural Networks for Wireless Scheduling
+
+**Graph Neural Networks | Reinforcement Learning | Wireless Networks**
+
+[Repository](https://github.com/JPArangoRenteria/GNNStudy)
+
+An experimental study investigating graph-based learning approaches for wireless network scheduling.
+
+The project explores:
+- Graph representations of wireless interference environments.
+- Graph Neural Networks (GNNs).
+- Reinforcement learning for access-point scheduling.
+- Throughput, collision, delay, and queue-stability metrics.
+- Comparisons between GNN-based, reinforcement-learning, and baseline scheduling approaches.
+
+This is an exploratory research project examining how graph representations can support decision-making in wireless environments.
+
+### 5. Bibliometrics & Research Network Analysis
+
+**Bibliometrics | Graph Analysis | Machine Learning | Computational Research**
+
+[Repository](https://github.com/JPArangoRenteria/Bibliometrics)
+
+An exploratory computational research project investigating publication trends and research relationships using publicly available scientific literature metadata.
+
+Areas explored include:
+- Publication metadata retrieval.
+- Bibliometric analysis and research trends.
+- Co-authorship network construction.
+- Graph statistics and node representations.
+- Graph Convolutional Networks (GCNs).
+- Unsupervised clustering of research publications.
+
+The project investigates how graph-based methods can help characterize scientific literature and research networks. It is exploratory and is not intended for clinical decision-making.
+
+### 6. Computational Linguistics Toolkit
+
+**Computational Linguistics | Natural Language Processing | Graph Analysis**
+
+[Repository](https://github.com/JPArangoRenteria/ComputationalLinguistics)
+
+A Python toolkit for exploring linguistic and poetic structures through computational methods.
+
+Features include:
+- Metrical pattern analysis.
+- Detection of common poetic feet, including iambic, trochaic, anapestic, and dactylic patterns.
+- Rhyme analysis and rhyme classification.
+- Alliteration detection.
+- Meter and rhyme transition graphs.
+- Command-line and JSON output.
+
+The project explores how linguistic structures can be represented and investigated using computational techniques.
+
+---
+
+## 🔬 Additional Projects
+
+Smaller projects and experiments covering mathematical modelling, software development, network analysis, and computational methods.
+
+| Project | Description | Repository |
+|---|---|---|
+| Website Graph Analyzer | Experiments with website crawling, graph construction, and network visualization. | [View](https://github.com/JPArangoRenteria/SecurityScriptIdeas) |
+| Military Battle Visualization | Mathematical modelling and visualization of military engagements. | [View](https://github.com/JPArangoRenteria/MilitaryBattleVisualization) |
+| Game Theory Library | Experiments with computational game theory and strategic modelling. | [View](https://github.com/JPArangoRenteria/GameTheoryLibrary) |
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+- Python
+- C / C++
+- MATLAB
+- R
+- SQL
+- Bash / Shell scripting
+
+### Telecommunications & Systems Engineering
+- Telecommunications systems
+- RF engineering and link budgets
+- Wireless networks
+- Software-Defined Networking
+- Embedded systems
+- Linux systems
+- Docker and Kubernetes
+- CI/CD and system monitoring
+
+### Scientific Computing & Data Science
+- NumPy
+- SciPy
+- Pandas
+- scikit-learn
+- PyTorch
+- Graph Neural Networks
+- Machine Learning
+- Statistical analysis
+- Mathematical modelling
+- Data visualization
+
+### Neuroimaging & Computational Research
+- MRtrix3
+- FSL
+- FreeSurfer
+- DIPY
+- MNE
+- SimpleITK
+- PyRadiomics
+- DataLad
+- Git-annex
+- TrueNAS
+
+### Other Tools & Technologies
+- Git and GitHub
+- Jupyter
+- REST APIs
+- Gradio
+- Mininet
+- Open vSwitch
+- Ryu SDN Controller
+
+---
+
+## 🎓 Education
+
+**Carleton University**  
+Bachelor of Engineering — Communications Engineering  
+2025
+
+**University of Waterloo**  
+Bachelor of Mathematics — Applied Mathematics  
+2020
+
+---
+
+## 🌎 Languages
+
+- Spanish — Native
+- English — Fluent
+- French — Intermediate
+
+---
+
+## 🔍 Areas of Interest
+
+- Telecommunications and wireless communications
+- Satellite communications and LEO networks
+- Network engineering and distributed systems
+- Scientific computing and computational mathematics
+- Applied artificial intelligence and machine learning
+- Graph Neural Networks and graph-based learning
+- Signal processing and image reconstruction
+- Computational neuroscience and neuroimaging
+- Computational linguistics and mathematical modelling
+- Research software engineering
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in opportunities and collaborations involving telecommunications engineering, scientific computing, applied AI/ML, research software, and computational engineering.
+
+- **LinkedIn:** [linkedin.com/in/juan-pablo-arango-0380b0191](https://www.linkedin.com/in/juan-pablo-arango-0380b0191/)
+- **GitHub:** [github.com/JPArangoRenteria](https://github.com/JPArangoRenteria)
+- **Personal Website:** [jparangorenteria.github.io](https://jparangorenteria.github.io)
+
+Thanks for visiting my profile!
